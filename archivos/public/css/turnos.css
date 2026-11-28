@@ -1,0 +1,163 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    background: #f4f0fb;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    color: #1e1337;
+}
+
+.caja {
+    background: #fff;
+    width: 100%;
+    max-width: 440px;
+    border-radius: 20px;
+    padding: 28px;
+    box-shadow: 0 10px 30px rgba(109, 47, 211, .15);
+}
+
+.volver {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: #6d2fd3;
+    text-decoration: none;
+    font-size: 14px;
+    margin-bottom: 16px;
+}
+
+h1 {
+    font-size: 22px;
+    margin-bottom: 4px;
+}
+
+.sub {
+    color: #6b6580;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.lugar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #f1e9ff;
+    border-radius: 14px;
+    padding: 14px;
+    margin-bottom: 18px;
+}
+
+.lugar i.icono {
+    font-size: 20px;
+    color: #6d2fd3;
+}
+
+.lugar h2 {
+    font-size: 16px;
+}
+
+.lugar p {
+    font-size: 13px;
+    color: #6b6580;
+}
+
+.estado {
+    font-size: 13px;
+    font-weight: 600;
+    margin-top: 2px;
+    display: inline-block;
+}
+
+.estado.verde {
+    color: #1f9d55;
+}
+
+.estado.amarillo {
+    color: #d98a00;
+}
+
+.estado.rojo {
+    color: #d6303b;
+}
+
+label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 12px 0 6px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d9cff0;
+    border-radius: 10px;
+    font-size: 15px;
+}
+
+input:focus,
+select:focus {
+    outline: 2px solid #6d2fd3;
+    border-color: transparent;
+}
+
+button.principal {
+    width: 100%;
+    margin-top: 20px;
+    padding: 14px;
+    border: 0;
+    border-radius: 12px;
+    background: #6d2fd3;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+button.principal:disabled {
+    background: #c9c2d6;
+    cursor: not-allowed;
+}
+
+.aviso {
+    background: #fdecee;
+    color: #a3202a;
+    border-radius: 10px;
+    padding: 12px;
+    font-size: 14px;
+    margin-bottom: 8px;
+    display: none;
+}
+
+.confirmacion {
+    display: none;
+    text-align: center;
+}
+
+.confirmacion .check {
+    font-size: 48px;
+    color: #1f9d55;
+    margin-bottom: 8px;
+}
+
+.turno {
+    font-size: 44px;
+    font-weight: 800;
+    color: #6d2fd3;
+    margin: 8px 0;
+}
+
+.confirmacion p {
+    color: #6b6580;
+    font-size: 14px;
+    margin-bottom: 4px;
+}

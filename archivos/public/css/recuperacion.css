@@ -1,0 +1,13 @@
+#mensajeRecuperacion {
+    margin-bottom: 20px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.error {
+    color: #d93636;
+}
+
+.exito {
+    color: #249653;
+}
